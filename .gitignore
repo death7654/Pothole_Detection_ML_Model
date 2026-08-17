@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# YOLO / training outputs
+training/runs/
+saved_models/
+*.pt
+*.onnx
+*.engine
+*_ncnn_model/
+*_openvino_model/
+*_saved_model/
+
+# Dataset (images not committed — see dataset/README.md)
+training/dataset/train/images/
+training/dataset/val/images/
+training/dataset/*.cache
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
